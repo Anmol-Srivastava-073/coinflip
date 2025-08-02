@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coin Flipper</title>
+</head>
+<body>
+    <style>
+    body {
+        background: linear-gradient(rgba(0, 0, 0, 0.85), rgba(0, 0, 0, 0.85)), url("casino-bg.jpg");
+        background-size: cover;
+        background-position: center;
+        font-family: 'Segoe UI', sans-serif;
+        color: #f5f5f5;
+        text-align: center;
+        padding: 40px;
+    }
+
+    h1 {
+        font-size: 2.5rem;
+        color: gold;
+        margin-bottom: 20px;
+    }
+
+    input[type="number"] {
+        padding: 10px;
+        font-size: 1rem;
+        width: 60px;
+        border: 2px solid #ccc;
+        border-radius: 10px;
+        text-align: center;
+        margin: 10px;
+    }
+
+    button {
+        padding: 12px 25px;
+        font-size: 1rem;
+        background-color: gold;
+        color: #000;
+        border: none;
+        border-radius: 12px;
+        cursor: pointer;
+        transition: background-color 0.3s ease;
+    }
+
+    button:hover {
+        background-color: #ae9840;
+    }
+    button:active{
+        background-color: #a2881f;
+    }
+
+    #cImg img {
+        margin: 10px;
+        width: 80px;
+        height: auto;
+        border-radius: 10px;
+        box-shadow: 0 0 10px rgba(255, 215, 0, 0.6);
+    }
+
+    #cRes {
+        margin-top: 20px;
+        font-size: 1.2rem;
+        color: #ddd;
+    }
+</style>
+    <div id="cont">
+    <h1 class="heading">Flipping a Coin</h1>
+    <label>No. of Coins: </label>
+    <input type="number" id="noofCoin" value="1" min="1">
+    <button id="clk" class="clk">Flip Coin</button>
+    <div id="cRes"></div>
+    <div id="cImg"></div>
+    </div>
+    <script src="coin.js"></script>
+</body>
+</html>
